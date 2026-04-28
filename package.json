@@ -1,0 +1,17 @@
+{
+  "name": "html-to-mp4",
+  "version": "1.0.0",
+  "description": "Convert HTML files to MP4 using Puppeteer",
+  "type": "module",
+  "bin": {
+    "html-to-mp4": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "puppeteer": "^22.0.0",
+    "puppeteer-screen-recorder": "^3.0.6"
+  }
+}
